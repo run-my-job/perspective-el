@@ -2,7 +2,7 @@ name: Perspective tests
 on: [push, pull_request]
 jobs:
   test-perspective:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
